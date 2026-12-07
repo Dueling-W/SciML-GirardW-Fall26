@@ -1,0 +1,37 @@
+# References 
+
+[1]	K. Xu and C. W. Chan, "Using Future Information to Reduce Waiting Times in the Emergency Department via Diversion," M&SOM, vol. 18, no. 3, pp. 314-331, Jul. 2016, doi: 10.1287/msom.2015.0573.
+
+[2]	C. Bleustein, D. B. Rothschild, A. Valen, E. Valatis, L. Schweitzer, and R. Jones, "Wait Times, Patient Satisfaction Scores, and the Perception of Care," The American Journal of Managed Care, vol. 20, no. 5, pp. 393-400, May 2014, Accessed: Nov. 25, 2026. [Online]. Available: https://pubmed.ncbi.nlm.nih.gov/25181568/
+
+[3]	D. Garcia-Vicu\ufffda, A. L\ufffdpez-Cheda, M. A. J\ufffdcome, and F. Mallor, "Estimation of patient flow in hospitals using up-to-date data. Application to bed demand prediction during pandemic waves," PLoS One, vol. 18, no. 2, p. e0282331, Feb. 2023, doi: 10.1371/journal.pone.0282331.
+
+[4]	"Urgent Care Visit Volume Data | Urgent Care Industry Data | Experity," Experity\ufffd. Accessed: Nov. 25, 2026. [Online]. Available: https://www.experityhealth.com/urgent-care-visit-data/
+
+[5]	V. K. Sudarshan, M. Brabrand, T. M. Range, and U. K. Wiil, "Performance evaluation of Emergency Department patient arrivals forecasting models by including meteorological and calendar information: A comparative study," Computers in Biology and Medicine, vol. 135, p. 104541, Aug. 2021, doi: 10.1016/j.compbiomed.2021.104541.
+
+[6]	S. Albrecht et al., "Forecasting severe respiratory disease hospitalizations using machine learning algorithms," BMC Med Inform Decis Mak, vol. 24, no. 1, p. 293, Oct. 2024, doi: 10.1186/s12911-024-02702-0.
+
+[7]	S. Hochreiter and J. Schmidhuber, "Long short-term memory," Neural Computation, vol. 9, no. 8, pp. 1735-1780, 1997
+
+[8]	C. F. Rusnock, E. W. Maxheimer, K. F. Oyama, and V. V. Valencia, "Simulation-Based Evaluation of the Effects of Patient Load on Mental Workload of Healthcare Staff," Simul Healthc, vol. 12, no. 4, pp. 260-267, Aug. 2017, doi: 10.1097/SIH.0000000000000248.
+
+[9]	B. J. Ford, H. Xu, and I. Valova, "A Real-Time Self-Adaptive Classifier for Identifying Suspicious Bidders in Online Auctions," Comput J, vol. 56, no. 5, pp. 646-663, May 2013, doi: 10.1093/comjnl/bxs025.
+
+[10]	W. Girard, H. Xu, and D. Yan, "SeADL: Self-Adaptive Deep Learning for Real-Time Marine Visibility Forecasting Using Multi-Source Sensor Data," Sensors, vol. 26, no. 2, p. 676, Jan. 2026, doi: 10.3390/s26020676.
+
+[11]	B. Nestor et al., "Rethinking clinical prediction: Why machine learning must consider year of care and feature aggregation," Nov. 30, 2018, arXiv: arXiv:1811.12583. doi: 10.48550/arXiv.1811.12583.
+
+[12]	E. S. Page, "CONTINUOUS INSPECTION SCHEMES," Biometrika, vol. 41, no. 1-2, pp. 100-115, Jun. 1954, doi: 10.1093/biomet/41.1-2.100.
+
+[13]	A. Johnson, T. Pollard, and R. Mark, "MIMIC-III Clinical Database," PhysioNet, Sep. 2016. doi: 10.13026/C2XW26.
+
+[14]	A. E. W. Johnson et al., "MIMIC-III, a freely accessible critical care database," Sci Data, vol. 3, no. 1, p. 160035, May 2016, doi: 10.1038/sdata.2016.35.
+
+[15]	"ILINet State Activity Indicator Map." Accessed: Nov. 25, 2026. [Online]. Available: https://gis.cdc.gov/grasp/fluview/main.html
+
+[16]	K. Team, "Keras documentation: The Functional API." Accessed: Nov. 25, 2026. [Online]. Available: https://keras.io/guides/functional_api/
+
+[17]	W. Girard, H. Xu, and D. Yan, "Real-Time Evolving Deep Learning Models for Predicting Hydropower Generation," in 2024 IEEE 3rd International Conference on Computing and Machine Intelligence (ICMI), Apr. 2024, pp. 1-6. doi: 10.1109/ICMI60790.2024.10585701.
+
+[18] L. Li, K. Jamieson, G. DeSalvo, A. Rostamizadeh, and A. Talwalkar, “Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization,” Journal of Machine Learning Research, vol. 18, no. 185, pp. 1–52, 2018.
